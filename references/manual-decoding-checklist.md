@@ -1,4 +1,3 @@
-[manual-decoding-checklist.md](https://github.com/user-attachments/files/35540611/manual-decoding-checklist.md)
 # Manual Decoding Checklist
 
 Use one copy of this checklist per file and one rule worksheet per rule.
