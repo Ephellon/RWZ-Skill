@@ -1,4 +1,3 @@
-[output-template.md](https://github.com/user-attachments/files/35540606/output-template.md)
 # Human-Readable Output Template
 
 Use this format for every rule. Keep the sections in this order.
