@@ -1,4 +1,3 @@
-[rules-writeups.md](https://github.com/user-attachments/files/35540625/rules-writeups.md)
 # Example Human-Readable Rule Writeups
 
 All names and addresses in these examples are fictional.
